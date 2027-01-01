@@ -1,2 +1,11 @@
-# RAG
-This is a project we are building for RAG and, importantly, for AI, which can be misled easily through malware documents and links.
+# AI Firewall for RAG and AI Applications
+
+A security layer that checks the question, the documents and the
+answer of a RAG chatbot. It aims to block prompt injection, remove
+hidden commands from documents, and mask API keys, emails and phone
+numbers in answers.
+
+Status: study and planning stage.
+
+My module (Krish Vaghasiya, 25DCE118): output guard, logs,
+audit trail and alerts.
